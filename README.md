@@ -48,7 +48,8 @@ Currently, groonga/mroonga provides these couples of versions.
 
 | tag                      | MySQL  | Mroonga | Groonga |
 |--------------------------|--------|---------|---------|
-| mysql-9.7-latest, latest | 9.7.4  | 16.15   | 16.1.4  |
+| mysql-9.7-latest, latest | 9.7.4.1 | 16.18   | 16.1.8  |
+| mysql-9.7.4.1-16.18      | 9.7.4.1 | 16.18   | 16.1.8  |
 | mysql-9.7.4-16.15        | 9.7.4  | 16.15   | 16.1.4  |
 
 ### For MySQL 8.4
