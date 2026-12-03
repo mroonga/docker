@@ -17,7 +17,9 @@ timestamp=$(date +%s)
 container_name="mroonga_build_test_${timestamp}"
 
 eval $(grep -E -o '[a-z]+_version=[0-9.]+' $context/Dockerfile)
-mysql_version=$(head -n1 $context/Dockerfile | grep -E -o '[0-9.]{2,}')
+# The image tag may have a fourth update number such as "8.4.13.1", but
+# the "version" variable has only three numbers such as "8.4.13".
+mysql_version=$(head -n1 $context/Dockerfile | grep -E -o '[0-9.]{2,}' | cut -d. -f1-3)
 
 function run_sql() {
   local sql="$1"
